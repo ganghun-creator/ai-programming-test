@@ -1,5 +1,5 @@
 # ai-programming-test
-안녕하세요# Week 11 - 테스트 코드 작성 및 GitHub 문서화
+# Week 11 - 테스트 코드 작성 및 GitHub 문서화
 
 ## 1. 프로젝트 소개
 
